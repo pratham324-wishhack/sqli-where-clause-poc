@@ -11,9 +11,10 @@ Using a `?` placeholder and passing user input separately as a tuple `(category,
 ## 3. How to Run
 ```bash
 git clone https://github.com/pratham324-wishhack/sqli-where-clause-poc.git
-cd PoW2027
+cd sqli-where-clause-poc
 pip install -r requirements.txt
-python app.py```
+python app.py
+'''
 
 ## 4. Proof of Concept (PoC)
 normal request (/vulnerable):
